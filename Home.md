@@ -27,3 +27,12 @@ Your SQL_PLUS might not work since Ghidra might mess with the Ports
 
 SQL_PLUS might display 
 ORA-12560: TNS:protocol adapter error
+
+An easy fix for this is startup all services associated with Oracle Databases. Run the following commands
+
+* net start OracleOraDB18Home2MTSRecoveryService 
+* net start  OracleOraDB18Home2TNSListener
+* net start  OracleRemExecServiceV2
+* net start  OracleServiceXE
+
+The first two services names depend on the no on installs on the machine. Might be slightly different
