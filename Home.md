@@ -21,3 +21,9 @@ An additional log is pushed
 * Windows x86 PE RTTI Analyzer> Couldn't find RTTI type info structure.
 
 if you don't have SQL_PLUS on your machine, A copy of the decompiled result has been posted in the repo(Feel free to play around)
+
+Note:
+Your SQL_PLUS might not work since Ghidra might mess with the Ports
+
+SQL_PLUS might display 
+ORA-12560: TNS:protocol adapter error
