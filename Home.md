@@ -1,0 +1,23 @@
+Welcome to the SimuPL-QL wiki!
+
+Here we are building an alternative of SQL-PLUS for educational purposes only
+
+In order to reverse engineer the executable (Have the following tools installed)
+* [Ghidra](https://ghidra-sre.org/ghidra_9.2_PUBLIC_20201113.zip) on Windows
+* radare2 on Linux
+
+If on Windows Ghidra automatically decompiles the file into x86 assembly language functions. The C code can be obtained by clicking on the function header.
+Ghidra will report these libraries as missing
+* KERNEL32.DLL
+* MSVCR.DLL
+* OCI.DLL
+* USER32.DLL
+Ghidra will try to rebuild the symbol tree using the inbuilt function directory.
+
+An additional log is pushed
+
+* PDB Universal> Missing 'PDB File' program property, unable to locate PDB
+* PDB Universal> Skipping PDB processing
+* Windows x86 PE RTTI Analyzer> Couldn't find RTTI type info structure.
+
+
