@@ -3,10 +3,14 @@ Uninstall by running this cmd
 
 Then remove the associated services from the admin cmd
 
-* sc delete OracleOraDb11g_home1ClrAgent		
+*  sc delete OracleOraDb11g_home1ClrAgent		
 *  sc delete OracleOraDb11g_home1TNSListener		
 *  sc delete OracleOraDB18Home1MTSRecoveryService	
 *  sc delete  OracleOraDB18Home1TNSListener		
 *  sc delete OracleServiceORCL	
 *  sc delete OracleServiceXE
 *  sc delete OracleVssWriterXE	
+*  sc delete OracleJobSchedulerXE		
+*  sc delete OracleOraDB18Home2MTSRecoveryService			
+*  sc delete OracleOraDB18Home2TNSListener		
+*  sc delete OracleVssWriterXE		
