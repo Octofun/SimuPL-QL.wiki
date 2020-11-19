@@ -20,4 +20,4 @@ An additional log is pushed
 * PDB Universal> Skipping PDB processing
 * Windows x86 PE RTTI Analyzer> Couldn't find RTTI type info structure.
 
-
+if you don't have SQL_PLUS on your machine, A copy of the decompiled result has been posted in the repo(Feel free to play around)
