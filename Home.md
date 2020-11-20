@@ -1,5 +1,7 @@
 Welcome to the SimuPL-QL wiki!
 
+[Here is that Stack_Overflow Question](https://stackoverflow.com/questions/286091/is-there-a-good-alternative-to-sqlplus-for-oracle)
+
 Here we are building an alternative of SQL-PLUS for educational purposes only
 
 In order to reverse engineer the executable (Have the following tools installed)
