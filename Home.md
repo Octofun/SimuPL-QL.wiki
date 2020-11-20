@@ -8,6 +8,12 @@ In order to reverse engineer the executable (Have the following tools installed)
 * [Ghidra](https://ghidra-sre.org/ghidra_9.2_PUBLIC_20201113.zip) on Windows
 * radare2 on Linux
 
+radare2 has a steep learning curve although I am now appreciating its usefulness. Please have Wine installed on the host.A particular example would be the graph view 
+Ghidra throws an Error
+`10000 nodes are the limit`
+`the Program has more`
+Solved by recompiling Ghidra.
+
 If on Windows Ghidra automatically decompiles the file into x86 assembly language functions. The C code can be obtained by clicking on the function header.
 Ghidra will report these libraries as missing
 * KERNEL32.DLL
